@@ -1,0 +1,157 @@
+import { MilestoneCategory, MilestoneTemplate } from '../types';
+
+export const MILESTONE_TEMPLATES: MilestoneTemplate[] = [
+  {
+    label: 'Buy Apartment — Metro City',
+    category: 'housing',
+    defaultAge: 32,
+    estimatedCost: 8000000,
+    description: '2–3 BHK in a metro city (Pune, Bangalore, Mumbai suburb)',
+  },
+  {
+    label: 'Own a Tier-2 City Home',
+    category: 'housing',
+    defaultAge: 35,
+    estimatedCost: 4500000,
+    description: 'Independent house or apartment in Tier-2 city',
+  },
+  {
+    label: 'Launch My Startup / Studio',
+    category: 'business',
+    defaultAge: 35,
+    estimatedCost: 1500000,
+    description: 'Initial capital for business launch or creative studio',
+  },
+  {
+    label: 'International MBA',
+    category: 'education',
+    defaultAge: 28,
+    estimatedCost: 4000000,
+    description: 'Top-tier business school abroad, 2-year program',
+  },
+  {
+    label: 'Higher Education (India)',
+    category: 'education',
+    defaultAge: 26,
+    estimatedCost: 1200000,
+    description: 'IIM / IIT executive program or domain certification',
+  },
+  {
+    label: 'Wedding & Celebration',
+    category: 'marriage',
+    defaultAge: 30,
+    estimatedCost: 1500000,
+    description: 'All-inclusive wedding budget',
+  },
+  {
+    label: 'Dream Car (Premium)',
+    category: 'vehicle',
+    defaultAge: 30,
+    estimatedCost: 2000000,
+    description: 'Premium sedan or SUV',
+  },
+  {
+    label: 'EV / Commuter Car',
+    category: 'vehicle',
+    defaultAge: 27,
+    estimatedCost: 1200000,
+    description: 'Practical everyday electric vehicle',
+  },
+  {
+    label: 'Europe Trip',
+    category: 'travel',
+    defaultAge: 34,
+    estimatedCost: 350000,
+    description: '14-day Europe itinerary for two',
+  },
+  {
+    label: 'Equity Portfolio Goal',
+    category: 'investment',
+    defaultAge: 35,
+    estimatedCost: 2000000,
+    description: 'Target portfolio size in equities / mutual funds',
+  },
+  {
+    label: 'Retirement Corpus',
+    category: 'retirement',
+    defaultAge: 60,
+    estimatedCost: 50000000,
+    description: '₹5 Cr target corpus for comfortable retirement',
+  },
+  {
+    label: 'Child\'s Education Fund',
+    category: 'education',
+    defaultAge: 45,
+    estimatedCost: 5000000,
+    description: 'Fund for child\'s undergraduate/postgraduate education',
+  },
+];
+
+export const CATEGORY_CONFIG: Record<
+  MilestoneCategory,
+  { color: string; borderColor: string; icon: string; label: string; textColor: string; }
+> = {
+  housing: {
+    color: 'rgba(59,130,246,0.15)',
+    borderColor: '#3B82F6',
+    icon: '🏠',
+    label: 'Housing',
+    textColor: '#60A5FA',
+  },
+  business: {
+    color: 'rgba(168,85,247,0.15)',
+    borderColor: '#A855F7',
+    icon: '💼',
+    label: 'Business',
+    textColor: '#C084FC',
+  },
+  travel: {
+    color: 'rgba(34,197,94,0.15)',
+    borderColor: '#22C55E',
+    icon: '✈️',
+    label: 'Travel',
+    textColor: '#4ADE80',
+  },
+  education: {
+    color: 'rgba(249,115,22,0.15)',
+    borderColor: '#F97316',
+    icon: '🎓',
+    label: 'Education',
+    textColor: '#FB923C',
+  },
+  marriage: {
+    color: 'rgba(244,114,182,0.15)',
+    borderColor: '#F472B6',
+    icon: '💑',
+    label: 'Marriage',
+    textColor: '#F9A8D4',
+  },
+  vehicle: {
+    color: 'rgba(99,102,241,0.15)',
+    borderColor: '#6366F1',
+    icon: '🚗',
+    label: 'Vehicle',
+    textColor: '#A5B4FC',
+  },
+  investment: {
+    color: 'rgba(234,179,8,0.15)',
+    borderColor: '#EAB308',
+    icon: '📈',
+    label: 'Investment',
+    textColor: '#FDE047',
+  },
+  retirement: {
+    color: 'rgba(20,184,166,0.15)',
+    borderColor: '#14B8A6',
+    icon: '🏖️',
+    label: 'Retirement',
+    textColor: '#2DD4BF',
+  },
+  other: {
+    color: 'rgba(100,116,139,0.15)',
+    borderColor: '#64748B',
+    icon: '⭐',
+    label: 'Other',
+    textColor: '#94A3B8',
+  },
+};
